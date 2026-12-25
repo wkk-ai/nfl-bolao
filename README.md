@@ -54,7 +54,7 @@ A static note lives at `/nfl-bolao/health/`. That is not a live database check.
 
 ## Daily score pull
 
-GitHub Action `.github/workflows/espn-scores.yml` reads ESPN once a day (and when you run it by hand) and updates **games only**. The public site cannot change scores. That job needs the `SUPABASE_DB_PASSWORD` repository secret. Do not put that password in the built site.
+GitHub Action `.github/workflows/espn-scores.yml` reads ESPN once a day, every hour during Sunday games (Brasília time), and when you run it by hand. It updates **games only**. The public site cannot change scores. That job needs the `SUPABASE_DB_PASSWORD` repository secret. Do not put that password in the built site.
 
 ## What is in the app
 
